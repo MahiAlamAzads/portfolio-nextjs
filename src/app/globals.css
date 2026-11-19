@@ -1,0 +1,1322 @@
+/* Google Sans Typography Integration */
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&family=Google+Sans+Text:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap');
+
+:root,
+[data-bs-theme="light"] {
+  --font-family-base: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --at-ff-body: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  --at-ff-heading: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  --bs-body-font-family: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  --bs-font-sans-serif: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  font-family: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+
+  /* Unified Google Material 3 Light Palette */
+  --g-bg: #ffffff;
+  --g-surface: #f8f9fa;
+  --g-surface-variant: #f1f3f4;
+  --g-border: #dadce0;
+  --g-text-primary: #202124;
+  --g-text-secondary: #5f6368;
+  --g-accent: #1a73e8;
+  --g-accent-hover: #1557b0;
+  --g-accent-soft: #e8f0fe;
+  --g-accent-text: #1967d2;
+  --g-success: #1e8e3e;
+  --g-success-soft: #e6f4ea;
+  --g-shadow-sm: 0 1px 2px rgba(60, 64, 67, 0.12), 0 1px 3px 1px rgba(60, 64, 67, 0.08);
+  --g-shadow-md: 0 4px 12px rgba(60, 64, 67, 0.12), 0 1px 3px rgba(60, 64, 67, 0.08);
+
+  /* Override template theme accent (removes orange) */
+  --at-theme-primary: #1a73e8 !important;
+  --at-common-black: #202124 !important;
+  --at-neutral-0: #ffffff !important;
+}
+
+[data-bs-theme="dark"] {
+  /* Unified Google Material 3 Dark Palette */
+  --g-bg: #131314;
+  --g-surface: #1e1f20;
+  --g-surface-variant: #282a2c;
+  --g-border: #3c4043;
+  --g-text-primary: #e3e3e3;
+  --g-text-secondary: #9aa0a6;
+  --g-accent: #8ab4f8;
+  --g-accent-hover: #aecbfa;
+  --g-accent-soft: rgba(138, 180, 248, 0.14);
+  --g-accent-text: #8ab4f8;
+  --g-success: #81c995;
+  --g-success-soft: rgba(129, 201, 149, 0.14);
+  --g-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --g-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+
+  --at-theme-primary: #8ab4f8 !important;
+  --at-common-black: #e3e3e3 !important;
+  --at-neutral-0: #131314 !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+body {
+  font-family: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+  background-color: var(--g-bg) !important;
+  color: var(--g-text-primary) !important;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Universal Google Sans Typography */
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+h1 *, h2 *, h3 *, h4 *, h5 *, h6 *,
+p, p *, a, a *, span, li, ul, ol,
+button, input, select, textarea,
+label, table, th, td, blockquote,
+.reveal-text, .reveal-text *,
+.at-rise-animation, .at-rise-animation *,
+.split-line, .split-line *,
+.sec-1-home-12__title, .sec-1-home-12__title *,
+.sec-1-home-12__sub, .sec-1-home-12__sub *,
+.footer-12__cta-title, .footer-12__cta-title *,
+.footer-12__cta-sub, .footer-12__brand-desc {
+  font-family: 'Google Sans', 'Google Sans Text', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+}
+
+a {
+  text-decoration: none;
+}
+
+.fa, .fa-brands, .fa-duotone, .fa-light, .fa-regular, .fa-solid,
+[class^="fa-"], [class*=" fa-"],
+.svg-inline--fa {
+  font-family: "Font Awesome 6 Pro", var(--at-ff-fontawesome) !important;
+  display: inline-block;
+}
+
+/* ==========================================================================
+   GOOGLE MATERIAL 3 HEADER & NAVIGATION
+   ========================================================================== */
+.google-header .at-header-area {
+  background: transparent;
+}
+
+.google-brand-text {
+  color: var(--g-text-primary) !important;
+  letter-spacing: -0.02em;
+  font-weight: 700 !important;
+}
+
+.google-nav-pill {
+  background: var(--g-surface) !important;
+  border: 1px solid var(--g-border) !important;
+  padding: 5px 10px !important;
+  border-radius: 9999px !important;
+  box-shadow: var(--g-shadow-sm);
+}
+
+.google-nav-pill nav ul {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  white-space: nowrap !important;
+  align-items: center !important;
+  margin-bottom: 0 !important;
+  padding: 0 !important;
+}
+
+.google-nav-pill nav ul li a {
+  padding: 8px 16px !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  color: var(--g-text-secondary) !important;
+  border-radius: 9999px;
+  white-space: nowrap !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.google-nav-pill nav ul li a:hover {
+  background-color: var(--g-surface-variant);
+  color: var(--g-text-primary) !important;
+}
+
+.google-icon-btn {
+  background: var(--g-surface);
+  border: 1px solid var(--g-border);
+  color: var(--g-text-primary);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Google Buttons */
+.google-btn-primary {
+  background-color: var(--g-accent) !important;
+  color: #ffffff !important;
+  border: 1px solid transparent !important;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+[data-bs-theme="dark"] .google-btn-primary {
+  color: #062e6f !important;
+  font-weight: 600;
+}
+
+.google-btn-primary:hover {
+  background-color: var(--g-accent-hover) !important;
+  box-shadow: var(--g-shadow-sm);
+  transform: translateY(-1px);
+}
+
+.google-btn-outlined {
+  background-color: transparent !important;
+  color: var(--g-text-primary) !important;
+  border: 1px solid var(--g-border) !important;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.google-btn-outlined:hover {
+  background-color: var(--g-surface-variant) !important;
+  border-color: var(--g-text-secondary) !important;
+  transform: translateY(-1px);
+}
+
+.google-btn-lg {
+  padding: 12px 26px;
+  font-size: 15px;
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.google-main {
+  background-color: var(--g-bg);
+}
+
+.google-hero-section {
+  background-color: var(--g-bg) !important;
+  padding-top: 124px !important;
+  padding-bottom: 64px !important;
+}
+
+.google-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  background: var(--g-surface);
+  border: 1px solid var(--g-border);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--g-text-secondary);
+}
+
+.google-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--g-success);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* Hero Full Rounded Portrait */
+.hero-portrait-wrap {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-portrait-ring {
+  padding: 4px;
+  border-radius: 50%;
+  background: var(--g-accent);
+  box-shadow: var(--g-shadow-md);
+  transition: transform 0.3s ease;
+  display: inline-block;
+}
+
+.hero-portrait-ring:hover {
+  transform: scale(1.03);
+}
+
+.hero-portrait-img {
+  width: 165px;
+  height: 165px;
+  border-radius: 50% !important;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+  border: 4px solid var(--g-bg);
+}
+
+.sec-1-home-12__title {
+  color: var(--g-text-primary) !important;
+  letter-spacing: -0.03em !important;
+  line-height: 1.12 !important;
+}
+
+.google-title-accent {
+  color: var(--g-accent) !important;
+}
+
+.sec-1-home-12__sub {
+  color: var(--g-text-secondary) !important;
+  font-size: 18px !important;
+  line-height: 1.6 !important;
+  margin-top: 18px !important;
+}
+
+.google-hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+/* Engineering Metrics Bar (Clean Tonal Google Cards) */
+.engineer-metrics-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 2.5rem;
+  width: 100%;
+  max-width: 880px;
+  text-align: left;
+}
+
+@media (max-width: 991px) {
+  .engineer-metrics-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 575px) {
+  .engineer-metrics-bar {
+    grid-template-columns: 1fr;
+  }
+}
+
+.engineer-metric-card {
+  background: var(--g-surface);
+  border: 1px solid var(--g-border);
+  border-radius: 16px;
+  padding: 18px 20px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.engineer-metric-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--g-accent);
+  box-shadow: var(--g-shadow-sm);
+}
+
+.engineer-metric-val {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--g-text-primary);
+  letter-spacing: -0.01em;
+}
+
+.engineer-metric-label {
+  font-size: 13px;
+  color: var(--g-text-secondary);
+  margin-top: 4px;
+}
+
+/* ==========================================================================
+   TERMINAL ARCHITECTURE WIDGET
+   ========================================================================== */
+.terminal-widget {
+  background: #1e1f20;
+  border: 1px solid var(--g-border);
+  border-radius: 16px;
+  box-shadow: var(--g-shadow-md);
+  overflow: hidden;
+  width: 100%;
+  text-align: left;
+  margin-top: 0.5rem;
+}
+
+.terminal-widget__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #282a2c;
+  border-bottom: 1px solid #3c4043;
+  gap: 12px;
+}
+
+.terminal-widget__dots {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot--red { background-color: #ea4335; }
+.dot--yellow { background-color: #fbbc04; }
+.dot--green { background-color: #34a853; }
+
+.terminal-widget__tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.terminal-widget__tab {
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  color: #9aa0a6;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.terminal-widget__tab:hover {
+  color: #e3e3e3;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.terminal-widget__tab.active {
+  background: rgba(138, 180, 248, 0.16);
+  color: #8ab4f8;
+  border-color: rgba(138, 180, 248, 0.35);
+  font-weight: 600;
+}
+
+.terminal-widget__tab .tab-name {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  font-size: 12px;
+}
+
+.terminal-widget__copy-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid #3c4043;
+  color: #e3e3e3;
+  border-radius: 9999px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.terminal-widget__copy-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.terminal-widget__body {
+  display: flex;
+  padding: 18px 16px;
+  overflow-x: auto;
+  background: #131314;
+  color: #e3e3e3;
+}
+
+.terminal-widget__line-numbers {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  padding-right: 16px;
+  margin-right: 12px;
+  user-select: none;
+  color: #5f6368;
+  border-right: 1px solid #282a2c;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.terminal-widget__code,
+.terminal-widget__code *,
+.terminal-widget__code code,
+.terminal-widget__line-numbers,
+.terminal-widget__line-numbers * {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace !important;
+}
+
+.terminal-widget__code {
+  margin: 0;
+  padding: 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #e3e3e3;
+  white-space: pre;
+}
+
+.terminal-widget__statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: #1e1f20;
+  border-top: 1px solid #282a2c;
+  font-size: 12px;
+  color: #9aa0a6;
+}
+
+.status-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-indicator-green {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34a853;
+  display: inline-block;
+}
+
+/* ==========================================================================
+   SECTIONS & SHARED TYPOGRAPHY
+   ========================================================================== */
+.google-section {
+  padding: 88px 0;
+  background-color: var(--g-bg);
+}
+
+.google-section--surface {
+  background-color: var(--g-surface);
+  border-top: 1px solid var(--g-border);
+  border-bottom: 1px solid var(--g-border);
+}
+
+.google-section__header {
+  max-width: 720px;
+  margin-bottom: 48px;
+}
+
+.google-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--g-accent-text);
+  margin-bottom: 10px;
+}
+
+.google-section__title {
+  font-size: clamp(28px, 3.6vw, 42px);
+  font-weight: 700;
+  color: var(--g-text-primary);
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  margin-bottom: 14px;
+}
+
+.google-section__sub {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--g-text-secondary);
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   PROJECTS SECTION (MATERIAL 3 ARCHITECTURE CARDS)
+   ========================================================================== */
+.google-projects-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.google-project-card {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  background: var(--g-bg);
+  border: 1px solid var(--g-border);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.google-project-card:hover {
+  border-color: var(--g-accent);
+  box-shadow: var(--g-shadow-md);
+}
+
+@media (max-width: 991px) {
+  .google-project-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+.google-project-card__visual {
+  background: var(--g-surface-variant);
+  border-right: 1px solid var(--g-border);
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 991px) {
+  .google-project-card__visual {
+    border-right: none;
+    border-bottom: 1px solid var(--g-border);
+  }
+}
+
+.google-arch-panel {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.google-arch-panel__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.google-arch-panel__num {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--g-accent-text);
+  background: var(--g-accent-soft);
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
+
+.google-arch-panel__layer {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--g-text-secondary);
+}
+
+.google-arch-nodes {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+}
+
+.google-arch-node {
+  background: var(--g-bg);
+  border: 1px solid var(--g-border);
+  color: var(--g-text-primary);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 8px;
+  border-radius: 8px;
+  white-space: nowrap;
+  box-shadow: var(--g-shadow-sm);
+}
+
+.google-arch-arrow {
+  color: var(--g-accent);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.google-arch-panel__note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--g-text-secondary);
+}
+
+.google-project-card__content {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.google-project-card__label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--g-text-secondary);
+}
+
+.google-pill-badge {
+  background: var(--g-accent-soft);
+  color: var(--g-accent-text);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 9999px;
+}
+
+.google-project-card__title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--g-text-primary);
+  letter-spacing: -0.015em;
+  margin-bottom: 12px;
+}
+
+.google-project-card__title a {
+  color: inherit;
+}
+
+.google-project-card__title a:hover {
+  color: var(--g-accent);
+}
+
+.google-project-card__desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--g-text-secondary);
+  margin-bottom: 20px;
+}
+
+.google-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.google-chip {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  background: var(--g-surface);
+  border: 1px solid var(--g-border);
+  color: var(--g-text-secondary);
+}
+
+.google-chip.is-accent {
+  background: var(--g-accent-soft);
+  border-color: transparent;
+  color: var(--g-accent-text);
+  font-weight: 600;
+}
+
+.google-project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* ==========================================================================
+   CAPABILITIES GRID (SERVICES)
+   ========================================================================== */
+.google-capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 991px) {
+  .google-capabilities-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 639px) {
+  .google-capabilities-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.google-capability-card {
+  background: var(--g-surface);
+  border: 1px solid var(--g-border);
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.google-capability-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--g-accent);
+  box-shadow: var(--g-shadow-sm);
+}
+
+.google-capability-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.google-capability-card__num {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--g-accent-text);
+  background: var(--g-accent-soft);
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
+
+.google-capability-card__arrow {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--g-bg);
+  border: 1px solid var(--g-border);
+  color: var(--g-text-secondary);
+}
+
+.google-capability-card__title {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--g-text-primary);
+  margin-bottom: 10px;
+}
+
+.google-capability-card__desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--g-text-secondary);
+  margin-bottom: 20px;
+}
+
+/* ==========================================================================
+   EXPERIENCE & SKILLS MATRIX CARDS
+   ========================================================================== */
+.google-card {
+  background: var(--g-bg);
+  border: 1px solid var(--g-border);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.google-card--compact {
+  padding: 22px;
+}
+
+.google-card__heading {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--g-text-primary);
+}
+
+.google-live-badge {
+  background: var(--g-success-soft);
+  color: var(--g-success);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.google-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--g-success);
+}
+
+.google-timeline-role {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--g-text-primary);
+}
+
+.google-text-accent {
+  color: var(--g-accent-text) !important;
+}
+
+.google-date-chip {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--g-text-secondary);
+  background: var(--g-surface);
+  border: 1px solid var(--g-border);
+  padding: 3px 10px;
+  border-radius: 9999px;
+}
+
+.google-timeline-sub {
+  font-size: 14px;
+  color: var(--g-text-secondary);
+}
+
+.google-timeline-bullets {
+  padding-left: 18px;
+  margin-top: 8px;
+  color: var(--g-text-secondary);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.google-timeline-bullets li {
+  margin-bottom: 6px;
+}
+
+.google-divider-top {
+  border-top: 1px solid var(--g-border);
+}
+
+.google-skill-cat {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--g-text-primary);
+  margin-bottom: 14px;
+}
+
+/* ==========================================================================
+   FOOTER CONSISTENCY (OVERRIDES TEMPLATE ORANGE)
+   ========================================================================== */
+.footer-12 {
+  background-color: #131314 !important;
+  border-top: 1px solid #282a2c !important;
+}
+
+.footer-12__cta-submit {
+  background-color: #1a73e8 !important;
+  color: #ffffff !important;
+  border-radius: 9999px !important;
+}
+
+.footer-12__cta-submit:hover {
+  background-color: #1557b0 !important;
+}
+
+.back-to-top,
+.progress-wrap svg.progress-circle path {
+  stroke: var(--g-accent) !important;
+}
+
+/* ==========================================================================
+   BLOG SECTION & ARTICLE READER (GOOGLE MATERIAL 3)
+   ========================================================================== */
+.google-blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+@media (max-width: 991px) {
+  .google-blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 639px) {
+  .google-blog-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.google-blog-card {
+  background: var(--g-surface);
+  border: 1px solid var(--g-border);
+  border-radius: 16px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.google-blog-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--g-accent);
+  box-shadow: var(--g-shadow-sm);
+}
+
+.google-blog-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.google-blog-card__readtime {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--g-text-secondary);
+}
+
+.google-blog-card__title {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--g-text-primary);
+  margin-bottom: 10px;
+}
+
+.google-blog-card__title a {
+  color: inherit;
+}
+
+.google-blog-card__title a:hover {
+  color: var(--g-accent);
+}
+
+.google-blog-card__excerpt {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--g-text-secondary);
+  margin-bottom: 18px;
+}
+
+.google-blog-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid var(--g-border);
+}
+
+.google-blog-card__date {
+  font-size: 12.5px;
+  color: var(--g-text-secondary);
+}
+
+.google-blog-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--g-accent-text) !important;
+}
+
+.google-blog-card__link:hover {
+  text-decoration: underline;
+}
+
+/* Article Reader */
+.google-article-body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.google-article-h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--g-text-primary);
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.google-article-p {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--g-text-secondary);
+  margin-bottom: 0;
+}
+
+.google-article-list {
+  padding-left: 20px;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--g-text-secondary);
+  font-size: 15.5px;
+  line-height: 1.7;
+}
+
+.google-inline-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
+  font-size: 13.5px;
+  background: var(--g-surface-variant);
+  color: var(--g-accent-text);
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid var(--g-border);
+}
+
+/* ==========================================================================
+   GOOGLE MATERIAL 3 MOBILE DRAWER & RESPONSIVE OPTIMIZATIONS
+   ========================================================================== */
+html,
+body,
+.google-main {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+.google-mobile-drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  z-index: 99999;
+  display: flex;
+  justify-content: flex-end;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.google-mobile-drawer-overlay.is-open {
+  opacity: 1;
+}
+
+.google-mobile-drawer {
+  width: min(320px, 86vw);
+  height: 100%;
+  background: var(--g-bg);
+  border-left: 1px solid var(--g-border);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%);
+  transition: transform 0.28s cubic-bezier(0.2, 0, 0, 1);
+  box-shadow: var(--g-shadow-md);
+}
+
+.google-mobile-drawer.is-open {
+  transform: translateX(0);
+}
+
+.google-mobile-drawer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--g-border);
+  margin-bottom: 16px;
+}
+
+.google-mobile-drawer__nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.google-mobile-drawer__link {
+  display: flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 10px 16px;
+  border-radius: 9999px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--g-text-primary) !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.google-mobile-drawer__link:hover,
+.google-mobile-drawer__link:active {
+  background: var(--g-accent-soft);
+  color: var(--g-accent-text) !important;
+}
+
+.google-mobile-drawer__footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--g-border);
+}
+
+@media (max-width: 767px) {
+  .google-header .at-header-area {
+    padding-top: 12px !important;
+    padding-bottom: 12px !important;
+    background: var(--g-bg);
+    border-bottom: 1px solid var(--g-border);
+  }
+
+  .google-hero-section {
+    padding-top: 92px !important;
+    padding-bottom: 44px !important;
+  }
+
+  .google-status-pill {
+    font-size: 12px;
+    padding: 6px 12px;
+    max-width: 100%;
+    text-align: left;
+    line-height: 1.35;
+  }
+
+  .hero-portrait-wrap {
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-portrait-img {
+    width: 124px;
+    height: 124px;
+  }
+
+  .sec-1-home-12__title {
+    font-size: clamp(28px, 7.6vw, 38px) !important;
+    line-height: 1.15 !important;
+  }
+
+  .sec-1-home-12__sub {
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+    margin-top: 14px !important;
+  }
+
+  .google-hero-ctas {
+    width: 100%;
+    gap: 10px;
+    margin-top: 22px;
+  }
+
+  .google-hero-ctas .google-btn-lg {
+    flex: 1 1 auto;
+    min-height: 46px;
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+
+  /* 2x2 Google Analytics style grid on mobile */
+  .engineer-metrics-bar {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px;
+    margin-top: 1.75rem;
+  }
+
+  .engineer-metric-card {
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .engineer-metric-val {
+    font-size: 15px;
+  }
+
+  .engineer-metric-label {
+    font-size: 11.5px;
+    line-height: 1.35;
+  }
+
+  /* Compact Terminal on mobile */
+  .terminal-widget {
+    border-radius: 14px;
+  }
+
+  .terminal-widget__header {
+    padding: 8px 12px;
+  }
+
+  .terminal-widget__body {
+    padding: 14px 12px;
+  }
+
+  .terminal-widget__line-numbers,
+  .terminal-widget__code,
+  .terminal-widget__code code {
+    font-size: 11.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  .terminal-widget__statusbar {
+    padding: 8px 12px;
+    font-size: 11px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Sections mobile rhythm */
+  .google-section {
+    padding: 48px 0;
+  }
+
+  .google-section__header {
+    margin-bottom: 28px;
+  }
+
+  .google-section__title {
+    font-size: 26px;
+  }
+
+  .google-section__sub {
+    font-size: 15px;
+  }
+
+  .google-project-card {
+    border-radius: 16px;
+  }
+
+  .google-project-card__visual {
+    padding: 18px;
+  }
+
+  .google-project-card__content {
+    padding: 20px;
+  }
+
+  .google-project-card__title {
+    font-size: 20px;
+  }
+
+  .google-project-card__desc {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .google-project-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .google-project-actions .google-btn-primary,
+  .google-project-actions .google-btn-outlined {
+    width: 100%;
+    min-height: 44px;
+  }
+
+  .google-capability-card,
+  .google-card,
+  .google-blog-card {
+    padding: 20px;
+  }
+}
+
+
