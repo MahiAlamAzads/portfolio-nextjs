@@ -12,27 +12,27 @@ const getArchitecturePreview = (num: string) => {
   switch (num) {
     case "01":
       return {
-        layer: "CLIENT ↔ SERVER SYNC",
-        nodes: ["PWA Client", "IndexedDB", "PostgreSQL 17"],
-        highlight: "Zero-data-loss offline sync + MFA & scrypt auth",
+        layer: "VOICE AI & AGENTIC ERP",
+        nodes: ["Gemini Live WS", "34 RBAC Tools", "PostgreSQL"],
+        highlight: "Bangla/Banglish/English voice + Zod validation & audit logs",
       };
     case "02":
       return {
-        layer: "DISTRIBUTED QUEUE",
-        nodes: ["API Gateway", "RabbitMQ", "Redis Pub/Sub"],
-        highlight: "Decoupled background workers • 5,400+ RPS",
+        layer: "EDGE & MULTI-LAYER CACHE",
+        nodes: ["Cloudflare", "Nginx + Redis", "Next.js / NestJS"],
+        highlight: "Page load cut from 5–7s to 1–2s • 70–80% Cloudflare cache",
       };
     case "03":
       return {
-        layer: "ENTERPRISE RBAC",
-        nodes: ["Next.js SSR", "Prisma ORM", "PostgreSQL"],
-        highlight: "Live room availability & dynamic pricing engine",
+        layer: "MICROSERVICES PLATFORM",
+        nodes: ["API Gateway", "6+ NestJS/Python", "PostgreSQL"],
+        highlight: "JWT validation, service-to-service auth & failure isolation",
       };
     default:
       return {
-        layer: "ZERO-KNOWLEDGE VAULT",
-        nodes: ["Web Crypto", "Encrypted Blob", "Docker Edge"],
-        highlight: "Client-side cryptographic hashing & secret tokens",
+        layer: "SHARED EXPENSE LEDGER",
+        nodes: ["Next.js", "Prisma ORM", "PostgreSQL"],
+        highlight: "Balances, deposits, fines, billing cycles & PDF/Excel reports",
       };
   }
 };
@@ -46,10 +46,10 @@ export function SelectedProjectsSection({
     <section id="projects" className="google-section google-section--surface" aria-label="Selected Projects">
       <div className="container">
         <header className="google-section__header">
-          <span className="google-eyebrow">PRODUCTION ARCHITECTURE &amp; SYSTEMS</span>
-          <h2 className="google-section__title">Engineered for High Throughput &amp; Scale.</h2>
+          <span className="google-eyebrow">SELECTED PROJECTS &bull; ALL BUILT SOLO</span>
+          <h2 className="google-section__title">Engineered for Scale, Speed &amp; Real-World Impact.</h2>
           <p className="google-section__sub">
-            A handpicked set of production ERP solutions, distributed queuing architectures, and full-stack web applications.
+            Production systems built end-to-end—covering real-time voice AI, high-speed edge caching, microservices, and transactional databases.
           </p>
         </header>
 

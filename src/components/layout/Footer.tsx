@@ -230,9 +230,9 @@ export function Footer({ profile }: FooterProps) {
             <div className="footer-12__col">
               <p className="footer-12__col-title">EXPERIENCE</p>
               <ul className="footer-12__col-links">
-                <li><span className="text-white-50">W Apparels Ltd.</span></li>
+                <li><span className="text-white-50">W. Apparels Ltd.</span></li>
                 <li><span className="text-white-50">TechTeamLead</span></li>
-                <li><span className="text-white-50">Devepath</span></li>
+                <li><span className="text-white-50">KISWAB Platform</span></li>
                 <li><span className="text-white-50">Rangpur Polytechnic</span></li>
               </ul>
             </div>
@@ -241,10 +241,10 @@ export function Footer({ profile }: FooterProps) {
             <div className="footer-12__col">
               <p className="footer-12__col-title">PROJECTS</p>
               <ul className="footer-12__col-links">
-                <li><a href="https://track-my-work-eosin.vercel.app" target="_blank" rel="noopener noreferrer">FocusLog Suite</a></li>
-                <li><a href="https://github.com/MahiAlamAzads" target="_blank" rel="noopener noreferrer">RabbitMQ Task App</a></li>
-                <li><a href="https://hotel-managment-app123.vercel.app" target="_blank" rel="noopener noreferrer">Meridian Hotel PMS</a></li>
-                <li><a href="https://env-manager-pi.vercel.app" target="_blank" rel="noopener noreferrer">Company Vault PWA</a></li>
+                <li><a href="https://agentic-inventory.kiswab.com" target="_blank" rel="noopener noreferrer">Agentic Dealership</a></li>
+                <li><a href="https://kiswab.com" target="_blank" rel="noopener noreferrer">KISWAB E-commerce</a></li>
+                <li><a href="https://apihub.kiswab.com" target="_blank" rel="noopener noreferrer">APIHub Microservices</a></li>
+                <li><a href="https://mess.kiswab.com" target="_blank" rel="noopener noreferrer">MessKhata System</a></li>
               </ul>
             </div>
 

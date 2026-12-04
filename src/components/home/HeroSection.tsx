@@ -15,10 +15,10 @@ interface HeroSectionProps {
 }
 
 export function HeroSection({
-  headlineLine1 = "High-Performance Systems.",
-  headlineLine2 = "Modern Full-Stack Engineering.",
-  statusText = "Full-Stack Engineer @ W Apparels Ltd. • Available for Opportunities",
-  subheadline = "Architecting ERP solutions for garment manufacturing, distributed task queues with RabbitMQ, and edge-cached web applications focused on maximizing RPS and sub-second latency.",
+  headlineLine1 = "Software Developer.",
+  headlineLine2 = "Full-Stack & Backend Engineering.",
+  statusText = "Software Developer @ W. Apparels Ltd. • Open to Opportunities",
+  subheadline = "Full-stack Software Developer with a backend focus, building and maintaining business-critical applications using TypeScript, NestJS, Next.js, and PostgreSQL.",
   email = "mahialamazad.bd@gmail.com",
   githubUrl = "https://github.com/MahiAlamAzads",
 }: HeroSectionProps) {
@@ -98,20 +98,20 @@ export function HeroSection({
             {/* Engineering Metrics Ribbon */}
             <div className="engineer-metrics-bar at_fade_anim" data-fade-from="bottom" data-delay=".3">
               <div className="engineer-metric-card">
-                <div className="engineer-metric-val">5,400+ RPS</div>
-                <div className="engineer-metric-label">k6 Benchmarked Concurrency</div>
+                <div className="engineer-metric-val">99.95% Uptime</div>
+                <div className="engineer-metric-label">CI/CD Pipeline (2,000 Activities)</div>
               </div>
               <div className="engineer-metric-card">
-                <div className="engineer-metric-val">99.9% Uptime</div>
-                <div className="engineer-metric-label">W Apparels ERP Store System</div>
+                <div className="engineer-metric-val">2h → 1 min</div>
+                <div className="engineer-metric-label">ERP Workflow Automation (50 Users)</div>
               </div>
               <div className="engineer-metric-card">
-                <div className="engineer-metric-val">RabbitMQ &amp; Redis</div>
-                <div className="engineer-metric-label">Decoupled Task Queues</div>
+                <div className="engineer-metric-val">BDT 2 Cr+</div>
+                <div className="engineer-metric-label">Monthly Orders (~US$160K ERP)</div>
               </div>
               <div className="engineer-metric-card">
-                <div className="engineer-metric-val">PostgreSQL 17</div>
-                <div className="engineer-metric-label">ACID Transactions &amp; Prisma</div>
+                <div className="engineer-metric-val">70–80% Cached</div>
+                <div className="engineer-metric-label">Cloudflare + Nginx + Redis (1–2s)</div>
               </div>
             </div>
 

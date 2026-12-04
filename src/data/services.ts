@@ -2,58 +2,58 @@ import { ServiceItem } from "@/types";
 
 export const servicesData: ServiceItem[] = [
   {
-    id: "fullstack-nextjs",
+    id: "backend-microservices",
     num: "01",
-    title: "Full-Stack Web Development",
+    title: "Backend & Microservices Architecture",
     description:
-      "Modern, responsive, production-ready web applications built with Next.js, React, and TypeScript. Seamless Server/Client component architecture, clean layouts, and top-tier SEO.",
+      "Building and maintaining 6+ isolated microservices using Node.js (NestJS, Fastify, Express.js) and Python with API Gateway routing, JWT validation, and secure service-to-service communication.",
     href: "https://github.com/MahiAlamAzads",
-    tags: ["Next.js", "React 19", "TypeScript", "Tailwind CSS"],
+    tags: ["NestJS", "Node.js", "Python", "Fastify", "Microservices"],
     isFilledIcon: true,
   },
   {
-    id: "high-perf-api",
+    id: "enterprise-erp",
     num: "02",
-    title: "High-Performance Backend & APIs",
+    title: "Enterprise ERP Systems",
     description:
-      "Engineered for high concurrency and maximum Requests-Per-Second (RPS). Resilient RESTful and WebSocket microservices using Node.js, Express, and NestJS with defensive rate-limiting.",
+      "End-to-end ERP frontend, backend, and architecture automating manual workflows into one-click processes—supporting 100+ suppliers, 20+ buyers, RBAC, and high-volume monthly orders.",
     href: "https://github.com/MahiAlamAzads",
-    tags: ["Node.js", "Express.js", "NestJS", "Max RPS"],
+    tags: ["ERP Systems", "PostgreSQL", "Prisma", "RBAC"],
+  },
+  {
+    id: "ai-voice-integration",
+    num: "03",
+    title: "AI Integration & Real-Time Voice",
+    description:
+      "Real-time voice and text agents powered by Google Gemini Live API over WebSockets, backed by role-filtered tools, Zod validation, user confirmation gates, audit logs, and rate limits.",
+    href: "https://github.com/MahiAlamAzads",
+    tags: ["Google Gemini API", "WebSockets", "Zod", "Audit Logs"],
+  },
+  {
+    id: "caching-edge",
+    num: "04",
+    title: "High-Speed Caching & Edge Delivery",
+    description:
+      "Slashing page loads from 5–7s down to 1–2s using Nginx load balancing and caching, Cloudflare edge cache (70–80% cache hit ratio), Redis, and browser-side API caching.",
+    href: "https://github.com/MahiAlamAzads",
+    tags: ["Nginx", "Cloudflare", "Redis", "Lighthouse"],
   },
   {
     id: "database-modeling",
-    num: "03",
-    title: "Database Engineering & ORM",
-    description:
-      "Relational schema modeling, indexing, query optimization, and migration workflows using PostgreSQL, Prisma ORM, MySQL, and MongoDB. Structured for strict data integrity.",
-    href: "https://github.com/MahiAlamAzads",
-    tags: ["PostgreSQL", "Prisma ORM", "MongoDB", "MySQL"],
-  },
-  {
-    id: "caching-queues",
-    num: "04",
-    title: "Multi-Layer Caching & Message Queues",
-    description:
-      "Drastically cut down latency with Redis caching layers, background job queues with RabbitMQ, and Cloudflare Edge caching for ultra-responsive user experiences.",
-    href: "https://github.com/MahiAlamAzads",
-    tags: ["Redis", "RabbitMQ", "Cloudflare", "Edge Computing"],
-  },
-  {
-    id: "enterprise-erp",
     num: "05",
-    title: "Enterprise ERP & SaaS Solutions",
+    title: "Database Design & Persistence",
     description:
-      "Store and inventory management software, clinic and school management applications, granular role-based permissions (RBAC), and mission-critical internal business platforms.",
+      "Relational schema modeling, query tuning, and transactional integrity across PostgreSQL, MySQL, MongoDB, Redis, and Prisma ORM for business-critical applications.",
     href: "https://github.com/MahiAlamAzads",
-    tags: ["ERP Systems", "RBAC", "Store Management", "SaaS"],
+    tags: ["PostgreSQL", "Prisma", "Redis", "MySQL", "MongoDB"],
   },
   {
-    id: "devops-vps",
+    id: "devops-cicd-testing",
     num: "06",
-    title: "DevOps & Cloud VPS Deployment",
+    title: "Production Infrastructure, CI/CD & Testing",
     description:
-      "End-to-end Linux VPS configuration, Docker container orchestration, Nginx reverse proxy tuning, SSL certification, and automated deployment pipelines on Vercel and cloud hosts.",
+      "Dockerized VPS & AWS EC2/S3 deployments with GitHub Actions CI/CD pipelines (2–3 min deploys, 99.95% uptime), automated Jest & Supertest suites, and rollback support.",
     href: "https://github.com/MahiAlamAzads",
-    tags: ["Docker", "Linux VPS", "Nginx", "CI/CD"],
+    tags: ["Docker", "AWS EC2/S3", "CI/CD", "Jest", "Supertest"],
   },
 ];

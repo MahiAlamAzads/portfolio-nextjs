@@ -3,18 +3,14 @@
 import React, { useState } from "react";
 
 const ENGINEER_JSON = `{
-  "name": "MD. Mahi Alam Azad",
-  "role": "Full-Stack Engineer & Backend Systems Architect",
-  "organization": "W Apparels Ltd. (Garment ERP & Factory Logistics)",
-  "education": "Rangpur Polytechnic Institute (CST)",
-  "specialties": [
-    "Enterprise ERP & Store Inventory Systems",
-    "RabbitMQ Message Queues & Microservices",
-    "Multi-Layer Redis In-Memory Caching",
-    "Offline-First PWAs (IndexedDB + PostgreSQL Sync)",
-    "Linux VPS, Docker & Nginx Reverse Proxy"
-  ],
-  "status": "Available for High-Impact Engineering Roles"
+  "name": "Mahi Alam Azad",
+  "role": "Software Developer | Full-Stack & Backend Engineering",
+  "currentRole": "Software Developer @ W. Apparels Ltd. (Aug 2026 – Present)",
+  "previousRole": "Full-Stack Developer @ TechTeamLead (Feb 2026 – May 2026)",
+  "education": "Diploma in Engineering, CST — Rangpur Polytechnic Institute (2024–2028)",
+  "coreStack": ["TypeScript", "JavaScript", "Python", "NestJS", "Next.js", "PostgreSQL", "Redis", "Prisma"],
+  "infrastructure": ["Docker", "Linux", "Nginx", "AWS EC2/S3", "Cloudflare", "GitHub Actions CI/CD"],
+  "focus": "ERP Systems, Microservices, AI Integration & High-Performance Infrastructure"
 }`;
 
 export function TerminalArchitectureWidget() {
@@ -70,13 +66,13 @@ export function TerminalArchitectureWidget() {
       <div className="terminal-widget__statusbar">
         <div className="status-item">
           <span className="status-indicator-green" />
-          <span>PostgreSQL 17 Active</span>
+          <span>99.95% CI/CD Uptime</span>
         </div>
         <div className="status-item">
-          <span>RabbitMQ Cluster: Connected</span>
+          <span>NestJS • Next.js • PostgreSQL</span>
         </div>
         <div className="status-item d-none d-sm-block">
-          <span>UTF-8 • JSON • Node.js</span>
+          <span>UTF-8 • JSON • Rangpur, BD</span>
         </div>
       </div>
     </div>

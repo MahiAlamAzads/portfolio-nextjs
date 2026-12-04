@@ -7,10 +7,10 @@ export function AboutBrandsSection() {
     <section id="about" className="google-section google-section--surface" aria-label="Experience and Technical Skills">
       <div className="container">
         <header className="google-section__header">
-          <span className="google-eyebrow">EXPERIENCE &amp; BACKGROUND</span>
+          <span className="google-eyebrow">PROFESSIONAL EXPERIENCE &amp; SKILLS</span>
           <h2 className="google-section__title">Engineering Journey &amp; Stack.</h2>
           <p className="google-section__sub">
-            Currently serving as a Full-Stack Engineer at <strong>W Apparels Ltd.</strong>, building enterprise ERP software for garment manufacturing store management while pursuing a Diploma in Computer Science Technology at <strong>Rangpur Polytechnic Institute</strong> (2024&ndash;2028).
+            Full-stack Software Developer with a backend focus, independently developing and deploying business-critical applications across ERP development, microservices architecture, AI integration, and production infrastructure.
           </p>
         </header>
 
@@ -20,7 +20,7 @@ export function AboutBrandsSection() {
           <div className="col-12 col-lg-7">
             <div className="google-card h-100">
               <div className="d-flex align-items-center justify-content-between mb-4">
-                <h3 className="google-card__heading mb-0">Engineering Experience</h3>
+                <h3 className="google-card__heading mb-0">Professional Experience</h3>
                 <span className="google-live-badge">
                   <span className="google-live-dot" /> Active Role
                 </span>
@@ -29,22 +29,22 @@ export function AboutBrandsSection() {
               <div className="google-timeline-item">
                 <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                   <h4 className="google-timeline-role mb-0">
-                    Full-Stack Engineer <span className="google-text-accent">@ W Apparels Ltd.</span>
+                    Software Developer <span className="google-text-accent">— W. Apparels Ltd.</span>
                   </h4>
-                  <span className="google-date-chip">2024 — Present</span>
+                  <span className="google-date-chip">Aug 2026 – Present</span>
                 </div>
                 <p className="google-timeline-sub mb-2">
-                  Garment Manufacturing ERP &amp; Enterprise Store Inventory Management
+                  Garment Manufacturing ERP &amp; Production Infrastructure
                 </p>
                 <ul className="google-timeline-bullets mb-0">
                   <li>
-                    Architected multi-tier inventory and warehouse store tracking modules handling batch materials, order allocations, and factory requisitions.
+                    Automated four manual ERP workflows into one-click processes; cut store-status and stock checks from 2 hours to 1 minute for 50 users.
                   </li>
                   <li>
-                    Engineered transactional schemas in PostgreSQL with Prisma ORM, preventing race conditions and maintaining 99.9% uptime across shifts.
+                    Independently lead the ERP frontend, backend, infrastructure, and architecture with garment operations teams; supports 100+ suppliers, 20+ buyers, and BDT 2 crore (&approx;US$160K) in monthly orders.
                   </li>
                   <li>
-                    Built server-rendered dashboards in Next.js 16 (App Router) delivering sub-second query speeds for plant managers.
+                    Built a CI/CD pipeline processing 2,000 activities at 99.95% uptime, with Jest/Supertest checks and rollback support.
                   </li>
                 </ul>
               </div>
@@ -52,22 +52,19 @@ export function AboutBrandsSection() {
               <div className="google-timeline-item mt-4 pt-4 google-divider-top">
                 <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                   <h4 className="google-timeline-role mb-0">
-                    Distributed Systems &amp; Backend Engineer <span className="google-text-accent">@ Independent</span>
+                    Full-Stack Developer <span className="google-text-accent">— TechTeamLead</span>
                   </h4>
-                  <span className="google-date-chip">2023 — Present</span>
+                  <span className="google-date-chip">Feb 2026 – May 2026</span>
                 </div>
                 <p className="google-timeline-sub mb-2">
-                  High-Throughput Microservices &amp; Offline-First Progressive Web Applications
+                  Doctor-Management ERP &amp; CI/CD Infrastructure
                 </p>
                 <ul className="google-timeline-bullets mb-0">
                   <li>
-                    Implemented asynchronous message processing using RabbitMQ and Redis Pub/Sub, achieving 5,400+ RPS in k6 load benchmarks.
+                    Built prescription and appointment management features for doctor-management ERP applications, with role-based access for 3–5 user roles.
                   </li>
                   <li>
-                    Engineered offline-first state synchronization combining IndexedDB with server-side reconciliation in PostgreSQL.
-                  </li>
-                  <li>
-                    Hardened backend security with scrypt key derivation, SHA-256 HMAC session tokens, and cryptographic MFA authentication.
+                    Migrated deployment from Vercel to a VPS with a GitHub Actions CI/CD pipeline that deploys in 2–3 minutes.
                   </li>
                 </ul>
               </div>
@@ -78,30 +75,38 @@ export function AboutBrandsSection() {
           <div className="col-12 col-lg-5">
             <div className="google-card h-100">
               <div className="mb-4">
-                <h3 className="google-card__heading mb-0">Education &amp; Foundation</h3>
+                <h3 className="google-card__heading mb-0">Education &amp; Core</h3>
               </div>
 
               <div className="google-timeline-item">
                 <div className="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
                   <h4 className="google-timeline-role mb-0">
-                    Diploma in Engineering — CST
+                    Diploma in Engineering, CST
                   </h4>
-                  <span className="google-date-chip">2024 — 2028</span>
+                  <span className="google-date-chip">Jan 2024 – Jan 2028</span>
                 </div>
                 <p className="google-text-accent fw-500 mb-2" style={{ fontSize: "14px" }}>
-                  Rangpur Polytechnic Institute &bull; Rangpur, Bangladesh
+                  Rangpur Polytechnic Institute &bull; Expected Jan 2028
                 </p>
-                <p className="google-timeline-sub mb-3">
-                  Curriculum specializing in core computer science, software engineering principles, and operating systems.
+                <p className="google-timeline-sub mb-4">
+                  Computer Science &amp; Technology program focused on software engineering, algorithms, and scalable system architecture.
                 </p>
-                <div>
-                  <span className="google-eyebrow d-block mb-2">Key Core Disciplines</span>
+
+                <div className="mb-4">
+                  <span className="google-eyebrow d-block mb-2">Core Engineering Foundations</span>
                   <div className="d-flex flex-wrap gap-2">
-                    <span className="google-chip">Data Structures &amp; Algorithms</span>
-                    <span className="google-chip">Database Management Systems</span>
-                    <span className="google-chip">Operating Systems &amp; Linux</span>
-                    <span className="google-chip">Computer Networking</span>
-                    <span className="google-chip">Software Architecture</span>
+                    <span className="google-chip">Algorithms</span>
+                    <span className="google-chip">Data Structures</span>
+                    <span className="google-chip">System Design</span>
+                    <span className="google-chip">Scalability</span>
+                  </div>
+                </div>
+
+                <div>
+                  <span className="google-eyebrow d-block mb-2">Languages</span>
+                  <div className="d-flex flex-wrap gap-2">
+                    <span className="google-chip is-accent">English</span>
+                    <span className="google-chip is-accent">Bangla</span>
                   </div>
                 </div>
               </div>
@@ -113,32 +118,32 @@ export function AboutBrandsSection() {
         <div className="row g-3 mt-4">
           <div className="col-12 col-sm-6 col-lg-3">
             <div className="google-card google-card--compact h-100">
-              <h4 className="google-skill-cat">Backend &amp; Distributed</h4>
+              <h4 className="google-skill-cat">Languages &amp; Backend</h4>
               <div className="google-tag-list">
+                <span className="google-chip is-accent">TypeScript</span>
+                <span className="google-chip">JavaScript</span>
+                <span className="google-chip">Python</span>
+                <span className="google-chip is-accent">NestJS</span>
                 <span className="google-chip">Node.js</span>
+                <span className="google-chip">Fastify</span>
                 <span className="google-chip">Express.js</span>
-                <span className="google-chip">NestJS</span>
-                <span className="google-chip is-accent">RabbitMQ</span>
-                <span className="google-chip is-accent">Redis Pub/Sub</span>
-                <span className="google-chip">BullMQ</span>
-                <span className="google-chip">WebSockets</span>
                 <span className="google-chip">REST APIs</span>
+                <span className="google-chip">Microservices</span>
               </div>
             </div>
           </div>
 
           <div className="col-12 col-sm-6 col-lg-3">
             <div className="google-card google-card--compact h-100">
-              <h4 className="google-skill-cat">Frontend &amp; Client</h4>
+              <h4 className="google-skill-cat">Frontend &amp; AI</h4>
               <div className="google-tag-list">
-                <span className="google-chip is-accent">Next.js 16</span>
-                <span className="google-chip">React 19</span>
-                <span className="google-chip">TypeScript</span>
+                <span className="google-chip is-accent">Next.js</span>
+                <span className="google-chip">React</span>
                 <span className="google-chip">Tailwind CSS</span>
-                <span className="google-chip">Zustand</span>
-                <span className="google-chip">Redux Toolkit</span>
-                <span className="google-chip">PWA / Offline-First</span>
-                <span className="google-chip">IndexedDB</span>
+                <span className="google-chip">HTML / CSS</span>
+                <span className="google-chip is-accent">Gemini Live API</span>
+                <span className="google-chip">WebSockets</span>
+                <span className="google-chip">Zod</span>
               </div>
             </div>
           </div>
@@ -147,30 +152,29 @@ export function AboutBrandsSection() {
             <div className="google-card google-card--compact h-100">
               <h4 className="google-skill-cat">Databases &amp; Caching</h4>
               <div className="google-tag-list">
-                <span className="google-chip is-accent">PostgreSQL 17</span>
-                <span className="google-chip">Prisma ORM</span>
+                <span className="google-chip is-accent">PostgreSQL</span>
+                <span className="google-chip is-accent">Redis</span>
+                <span className="google-chip">Prisma</span>
                 <span className="google-chip">MySQL</span>
                 <span className="google-chip">MongoDB</span>
-                <span className="google-chip is-accent">Redis In-Memory</span>
-                <span className="google-chip">Schema Design</span>
-                <span className="google-chip">Query Tuning</span>
-                <span className="google-chip">ACID Transactions</span>
               </div>
             </div>
           </div>
 
           <div className="col-12 col-sm-6 col-lg-3">
             <div className="google-card google-card--compact h-100">
-              <h4 className="google-skill-cat">DevOps &amp; Tooling</h4>
+              <h4 className="google-skill-cat">Infrastructure &amp; Testing</h4>
               <div className="google-tag-list">
-                <span className="google-chip is-accent">Linux VPS (Ubuntu)</span>
-                <span className="google-chip">Docker</span>
-                <span className="google-chip">Nginx Reverse Proxy</span>
-                <span className="google-chip">Git / GitHub</span>
-                <span className="google-chip">Postman</span>
-                <span className="google-chip is-accent">k6 Load Testing</span>
+                <span className="google-chip is-accent">Docker</span>
+                <span className="google-chip">Linux</span>
+                <span className="google-chip">Nginx</span>
+                <span className="google-chip">AWS EC2/S3</span>
+                <span className="google-chip is-accent">Cloudflare</span>
                 <span className="google-chip">CI/CD</span>
-                <span className="google-chip">SSL / TLS</span>
+                <span className="google-chip">Jest</span>
+                <span className="google-chip">Supertest</span>
+                <span className="google-chip">JWT / RBAC</span>
+                <span className="google-chip">Postman</span>
               </div>
             </div>
           </div>
