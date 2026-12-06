@@ -218,11 +218,12 @@ export function Footer({ profile }: FooterProps) {
             <div className="footer-12__col">
               <p className="footer-12__col-title">NAVIGATION</p>
               <ul className="footer-12__col-links">
-                <li><Link href="#projects">Projects</Link></li>
-                <li><Link href="#services">Capabilities</Link></li>
-                <li><Link href="#about">Experience</Link></li>
-                <li><Link href="#blog">Blog</Link></li>
-                <li><Link href="#contact">Contact</Link></li>
+                <li><Link href="/#projects">Projects</Link></li>
+                <li><Link href="/#services">Capabilities</Link></li>
+                <li><Link href="/#about">Experience</Link></li>
+                <li><Link href="/#blog">Blog</Link></li>
+                <li><Link href="/cv">CV / Resume</Link></li>
+                <li><Link href="/#contact">Contact</Link></li>
               </ul>
             </div>
 

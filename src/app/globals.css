@@ -1319,4 +1319,153 @@ body,
   }
 }
 
+/* ==========================================================================
+   CV / RESUME PAGE (GOOGLE MATERIAL 3 + PRINT STYLES)
+   ========================================================================== */
+.cv-document {
+  padding: 40px;
+}
+
+@media (max-width: 767px) {
+  .cv-page-main {
+    padding-top: 90px !important;
+    padding-bottom: 48px !important;
+  }
+
+  .cv-document {
+    padding: 22px;
+  }
+}
+
+.cv-doc-header {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--g-border);
+  margin-bottom: 24px;
+}
+
+.cv-doc-name {
+  font-size: clamp(26px, 3.5vw, 34px);
+  font-weight: 700;
+  color: var(--g-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.cv-doc-role {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--g-accent-text);
+  letter-spacing: 0.02em;
+}
+
+.cv-doc-contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  font-size: 13.5px;
+  color: var(--g-text-secondary);
+}
+
+.cv-doc-contact-row a {
+  color: var(--g-accent-text);
+  font-weight: 500;
+}
+
+.cv-doc-contact-row a:hover {
+  text-decoration: underline;
+}
+
+.cv-doc-section {
+  padding-bottom: 22px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--g-border);
+}
+
+.cv-doc-heading {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--g-accent-text);
+  margin-bottom: 12px;
+}
+
+.cv-doc-text {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--g-text-secondary);
+}
+
+.cv-skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cv-skill-row {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--g-text-secondary);
+}
+
+.cv-skill-row strong {
+  color: var(--g-text-primary);
+  font-weight: 600;
+}
+
+.cv-entry-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--g-text-primary);
+}
+
+.cv-project-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--g-accent-text);
+}
+
+.cv-project-link:hover {
+  text-decoration: underline;
+}
+
+.cv-stack-line {
+  font-size: 13.5px;
+  color: var(--g-text-secondary);
+}
+
+.cv-stack-line strong {
+  color: var(--g-text-primary);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  .google-main {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .cv-page-main {
+    padding: 0 !important;
+  }
+
+  .cv-document {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  .cv-doc-heading,
+  .cv-doc-role,
+  .cv-project-link,
+  .cv-doc-contact-row a {
+    color: #1a73e8 !important;
+  }
+}
+
+
 

@@ -3,39 +3,42 @@ import { NavItem } from "@/types";
 export const navigationData: NavItem[] = [
   {
     label: "Home",
-    href: "#",
+    href: "/",
   },
   {
     label: "Projects",
-    href: "#projects",
+    href: "/#projects",
   },
   {
     label: "Capabilities",
-    href: "#services",
+    href: "/#services",
   },
   {
     label: "Experience",
-    href: "#about",
+    href: "/#about",
   },
   {
     label: "Blog",
-    href: "#blog",
+    href: "/#blog",
+  },
+  {
+    label: "CV",
+    href: "/cv",
   },
   {
     label: "Contact",
-    href: "#contact",
+    href: "/#contact",
   },
 ];
 
 export const popularSearches = [
   "Next.js",
-  "React",
+  "NestJS",
   "PostgreSQL",
   "Node.js",
-  "Prisma ORM",
-  "RabbitMQ",
-  "Redis Caching",
-  "ERP Systems",
-  "Docker & VPS",
+  "Prisma",
+  "Redis",
+  "Docker",
+  "Cloudflare",
   "TypeScript",
 ];
